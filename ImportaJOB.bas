@@ -281,7 +281,7 @@ Function UpdateDRsList(JOBsheet As Worksheet) As Boolean
     
     tbl2.DataBodyRange.ClearContents
     
-    tbl2.Resize wsMF.Range("A1:K" & JOBsheet.Cells(1, 1).End(xlDown).Row + 1)
+    tbl2.Resize wsO.Range("A1:K" & JOBsheet.Cells(1, 1).End(xlDown).Row + 1)
     
     JOBsheet.Cells(1, 1).CurrentRegion.Copy
     
